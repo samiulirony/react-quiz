@@ -1,0 +1,36 @@
+Here are the 10 distinct React web development course quiz card thumbnail images, branded with "Learn with SAMIUL." The designs maintain a clean, professional, and consistent aesthetic, utilizing the blue gradient and glowing tech visuals established in the first image.
+
+QUIZ Titles:
+
+Thumb 1: React Fundamentals
+Title: "React for Beginners: Build Your First App"
+
+Thumb 2: State Management
+Title: "Mastering State Management: Hooks & Context API"
+
+Thumb 3: UI Components
+Title: "Building Reusable UI Components Like a Pro"
+
+Thumb 4: API Integration
+Title: "Integrating REST APIs & Data Fetching"
+
+Thumb 5: Navigation
+Title: "React Router v6: Single-Page App Navigation"
+
+Thumb 6: Form Handling
+Title: "Forms & Validation in React: Managing Inputs"
+
+Thumb 7: Performance Optimization
+Title: "Optimizing React Performance: Memoization & Lazy Loading"
+
+Thumb 8: Authentication
+Title: "Implementing Secure Authentication: Login & Protected Routes"
+
+Thumb 9: Styling React
+Title: "Styling React Like a Pro: Tailwind CSS"
+
+Thumb 10: Testing
+Title: "Testing React Applications: Jest & Unit Testing"
+
+
+
