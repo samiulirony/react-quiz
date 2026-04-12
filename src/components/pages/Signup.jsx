@@ -4,7 +4,7 @@ import Illustration from "../Illustration";
 function Signup() {
   return (
     <>
-      <h1>Create an account</h1>
+      <h2>Create an account</h2>
 
       <div className="column">
         <Illustration />
